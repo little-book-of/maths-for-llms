@@ -1,0 +1,158 @@
+# Content 
+
+*A Friendly Guide from Numbers to Neural Networks*
+
+- [Download PDF](https://github.com/little-book-of/maths-for-llms/blob/main/releases/book.pdf) - print-ready
+- [Download EPUB](https://github.com/little-book-of/maths-for-llms/blob/main/releases/book.epub) - e-reader friendly
+- [View LaTex](https://github.com/little-book-of/maths-for-llms/blob/main/releases/book.tex) - `.tex` source
+- [Source code (Github)](https://github.com/little-book-of/maths-for-llms) - Markdown source
+- [Read on GitHub Pages](https://little-book-of.github.io/maths-for-llms/books/en-US/book.html) - view online
+
+Licensed under **CC BY-NC-SA 4.0**.
+
+#### Chapter 1. Numbers and Meanings (1–10)
+
+1. What Does a Number Mean in a Model
+2. Counting, Tokens, and Frequency
+3. Integers, Floats, and Precision
+4. Scaling and Normalization
+5. Vectors as Collections of Numbers
+6. Coordinate Systems and Representations
+7. Measuring Distance and Similarity
+8. Mean, Variance, and Standard Deviation
+9. Distributions of Token Frequencies
+10. Why Numbers Alone Aren’t Enough
+
+
+#### Chapter 2. Algebra and Structure (11–20)
+
+11. Variables, Symbols, and Parameters
+12. Linear Equations and Model Layers
+13. Matrix Multiplication and Transformations
+14. Systems of Equations in Neural Layers
+15. Vector Spaces and Linear Independence
+16. Basis, Span, and Dimensionality
+17. Rank, Null Space, and Information
+18. Linear Maps as Functions
+19. Eigenvalues and Directions of Change
+20. Why Linear Algebra Is Everywhere in LLMs
+
+
+
+#### Chapter 3. Calculus of Change (21–30)
+
+21. Functions and Flows of Information
+22. Limits and Continuity in Models
+23. Derivatives and Sensitivity
+24. Partial Derivatives in Multi-Input Models
+25. Gradient as Direction of Learning
+26. Chain Rule and Backpropagation
+27. Integration and Accumulation of Signals
+28. Surfaces, Slopes, and Loss Landscapes
+29. Second Derivatives and Curvature
+30. Why Calculus Powers Optimization
+
+
+
+#### Chapter 4. Probability and Uncertainty (31–40)
+
+31. What Is Probability for a Model
+32. Random Variables and Token Sampling
+33. Probability Distributions and Softmax
+34. Expectation and Average Predictions
+35. Variance and Entropy
+36. Bayes’ Rule and Conditional Meaning
+37. Joint and Marginal Distributions
+38. Independence and Correlation
+39. Information Gain and Surprise
+40. Why Uncertainty Matters in LLMs
+
+
+
+#### Chapter 5. Statistics and Estimation (41–50)
+
+41. Sampling and Datasets
+42. Histograms and Frequency Counts
+43. Mean, Median, and Robustness
+44. Variance, Bias, and Noise
+45. Estimators and Consistency
+46. Confidence and Significance
+47. Hypothesis Testing for Model Validation
+48. Regression as Pattern Fitting
+49. Correlation vs Causation
+50. Why Statistics Grounds Model Evaluation
+
+
+
+#### Chapter 6. Geometry of Thought (51–60)
+
+51. Points, Spaces, and Embeddings
+52. Inner Products and Angles
+53. Orthogonality and Independence
+54. Norms and Lengths in Vector Space
+55. Projections and Attention
+56. Manifolds and Curved Spaces
+57. Clusters and Concept Neighborhoods
+58. High-Dimensional Geometry
+59. Similarity Search and Vector Databases
+60. Why Geometry Reveals Meaning
+
+
+
+#### Chapter 7. Optimization and Learning (61–70)
+
+61. What Is Optimization
+62. Objective Functions and Loss
+63. Gradient Descent and Its Variants
+64. Momentum, RMSProp, Adam
+65. Learning Rates and Convergence
+66. Local Minima and Saddle Points
+67. Regularization and Generalization
+68. Overfitting and Bias-Variance Trade-off
+69. Stochastic vs Batch Training
+70. Why Learning Is an Optimization Journey
+
+
+
+#### Chapter 8. Discrete Math and Graphs (71–80)
+
+71. Sets, Relations, and Mappings
+72. Combinatorics and Counting Tokens
+73. Graphs and Networks
+74. Trees, DAGs, and Computation Graphs
+75. Paths and Connectivity
+76. Dynamic Programming Intuitions
+77. Sequences and Recurrence
+78. Finite Automata and Token Flows
+79. Graph Attention and Dependencies
+80. Why Discrete Math Shapes Transformers
+
+
+
+#### Chapter 9. Information and Entropy (81–90)
+
+81. What Is Information
+82. Bits and Shannon Entropy
+83. Cross-Entropy Loss Explained
+84. Mutual Information and Alignment
+85. Compression and Language Modeling
+86. Perplexity as Predictive Power
+87. KL Divergence and Distillation
+88. Coding Theory and Efficiency
+89. Noisy Channels and Robustness
+90. Why Information Theory Guides Training
+
+
+
+#### Chapter 10. Advanced Math for Modern Models (91–100)
+
+91. Linear Operators and Functional Spaces
+92. Spectral Theory and Decompositions
+93. Singular Value Decomposition (SVD)
+94. Fourier Transforms and Attention
+95. Convolutions and Signal Processing
+96. Differential Equations in Dynamics
+97. Tensor Algebra and Multi-Mode Data
+98. Manifold Learning and Representation
+99. Category Theory and Compositionality
+100. The Mathematical Heart of LLMs
