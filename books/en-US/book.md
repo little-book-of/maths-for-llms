@@ -2187,7 +2187,7 @@ In deep learning, they pop up when we study:
 
 - Stability (large eigenvalues can make training unstable)  
 - Information flow (which directions carry signal)  
-- Attention and covariance matrices $where dominant directions = key features$  
+- Attention and covariance matrices where dominant directions $=$ key features  
 
 In short:  
 eigenvalues and eigenvectors reveal the soul of a transformation -  
